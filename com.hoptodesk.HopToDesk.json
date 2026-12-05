@@ -64,7 +64,7 @@
                 {
                     "type" : "file",
                     "url": "https://www.hoptodesk.com/hoptodesk.deb",
-                    "sha256": "6e0c65a239eb9fb214dbd2c4ef080ac521a216c15aa7b27f3e8f929b63350f9d"
+                    "sha256": "facd27e78d8866937ca2975d1bc7c6e359b70e9a548e62511f8dab653da393d1"
                 },
                 {
                     "type": "file",
